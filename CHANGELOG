@@ -1,4 +1,8 @@
 # -*- mode: org -*-
+* v3.7.1    2027-01-01
+
+- Thoughts and whitespace.
+
 * v3.7.0    2026-12-09
 
 - When using the sleeping editor, the visited file was deleted
